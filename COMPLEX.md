@@ -1,20 +1,20 @@
 # Energy Complex
-_Auto-updated 2026-12-01. Latest close: 2026-12-01. Situational awareness, not a forecast._
+_Auto-updated 2026-12-02. Latest close: 2026-12-02. Situational awareness, not a forecast._
 
 ## Where the complex closed
 
 | instrument | last | change | 30d vol |
 |---|---:|---:|---:|
-| WTI crude (USD/bbl) | 83.35 | +1.15% | - |
-| Brent crude (USD/bbl) | 89.25 | -6.70% | 3.6% |
-| TTF gas (EUR/MWh) | 85.83 | +0.00% | 4.2% |
-| Henry Hub gas (USD/MMBtu) | 3.43 | +1.45% | - |
+| WTI crude (USD/bbl) | 86.65 | +0.28% | - |
+| Brent crude (USD/bbl) | 92.46 | -2.46% | 3.4% |
+| TTF gas (EUR/MWh) | 87.44 | +4.42% | 4.2% |
+| Henry Hub gas (USD/MMBtu) | 3.51 | +0.63% | - |
 
 ## The spreads that matter
 
-**Brent - WTI: $5.90/bbl.** The transatlantic crude premium. It widens when seaborne (Brent) supply is threatened but US (WTI) supply is not - so a widening spread is a geopolitical risk signal, not a demand signal.
+**Brent - WTI: $5.81/bbl.** The transatlantic crude premium. It widens when seaborne (Brent) supply is threatened but US (WTI) supply is not - so a widening spread is a geopolitical risk signal, not a demand signal.
 
-**TTF / Henry Hub ratio: 25.0x.** European gas costs this many times US gas (before unit conversion). The wider it goes, the stronger the pull on US LNG cargoes toward Europe. This ratio is the reason US LNG exists.
+**TTF / Henry Hub ratio: 24.9x.** European gas costs this many times US gas (before unit conversion). The wider it goes, the stronger the pull on US LNG cargoes toward Europe. This ratio is the reason US LNG exists.
 
 ## Divergences worth noticing
 
